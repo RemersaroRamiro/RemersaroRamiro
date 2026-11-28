@@ -1,64 +1,48 @@
-<h1 align="center">👋 Hola, soy Ramiro Remersaro</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Ramiro Remersaro. Automatización e IA aplicada a procesos. Pipeline spec, plan, tareas y código, con una decisión humana entre cada etapa." src="assets/banner-light.svg" width="100%">
+</picture>
 
-<h3 align="center">Estudiante de Ingeniería en Sistemas | RPA Developer en IT4 Consulting S.A.</h3>
+Soy analista SSR de Innovación Tecnológica en **Loginter** y auxiliar docente de Diseño de Sistemas en la **UTN FRBA**. Relevo procesos con las áreas, decido qué conviene automatizar y lo llevo a producción con Python, RPA e IA generativa.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=1ABC9C&center=true&vCenter=true&lines=Apasionado+por+la+tecnología;Aprendiendo+IA+y+Machine+Learning;Buscando+crecer+profesionalmente" />
-</p>
+## Ahora
 
----
+| Dónde | Qué hago |
+| --- | --- |
+| Loginter, desde oct. 2026 | Defino lineamientos de uso de IA y criterios de gobierno para las automatizaciones. |
+| UTN FRBA, desde mar. 2026 | Mentoreo equipos de Diseño de Sistemas en Java, Spring Boot y JPA. |
+| Seminario de IA generativa, UTN FRBA | Di el bloque de Spec-Driven Development en el Aula Magna, el 26 de septiembre de 2026. |
 
-### 🚀 Sobre mí  
-Soy estudiante de **Ingeniería en Sistemas** en la **UTN**, actualmente cursando mi cuarto año.  
-Apasionado por las **Matemáticas** y la **Tecnología**, con interés en formarme en **Inteligencia Artificial** y **Machine Learning**.  
+Antes: consultor de automatización en IT4 Consulting (abr. 2025 a oct. 2026), con RPA en Python y Automation Anywhere para clientes enterprise.
 
-Desde abril de 2025 trabajo como **RPA Developer en IT4 Consulting S.A.**, donde diseño e implemento soluciones de automatización con **Python** y **Automation Anywhere**.  
+## Cómo trabajo con agentes
 
-Estoy abierto a nuevas oportunidades que me permitan seguir creciendo profesionalmente y adentrarme en el mundo de la IA aplicada.  
+> Lo que se delega es la formalidad, nunca el pensamiento.
 
----
+1. Primero la especificación, después el plan, después las tareas y recién al final el código.
+2. Una persona valida el resultado de cada etapa antes de pasar a la siguiente.
+3. La especificación es la fuente de verdad del proyecto.
 
-### 🛠️ Tecnologías y Herramientas  
+## Proyectos
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>&nbsp;
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-</p>
+| Proyecto | Qué es | Stack |
+| --- | --- | --- |
+| [El proceso del diseño empleando IA Generativa](https://utn-charla-genai.vercel.app) | Presentación web del seminario de UTN FRBA. Colaborador. [Video](https://www.youtube.com/live/hgt2uy3e2Bc) · [Material](https://docs.google.com/document/d/12pcyn0ZUgb-qusPKXV2RdIeetToPLRLhw3ncK5Ua_pM/edit?tab=t.0) | React, TypeScript, Vite |
+| [utn-genai-talk-exercises](https://github.com/disilab-frba-utn-edu-ar/utn-genai-talk-exercises) | Ejercicios del workshop: hooks, una skill con MCP y una feature con SDD. Colaborador. | React, Express, TypeScript, Vitest |
+| [tp2-ag-rover-marciano](https://github.com/RemersaroRamiro/tp2-ag-rover-marciano) | Algoritmo genético que evoluciona el diseño de un rover marciano y lo evalúa con simulación física. | Python, DEAP, MuJoCo |
+| [TP-SSOO-2024](https://github.com/RemersaroRamiro/TP-SSOO-2024) | Sistema operativo distribuido con módulos de kernel, CPU, memoria y filesystem comunicados por sockets. | C |
 
----
+## Stack
 
-### 🚀 Proyectos destacados  
+| Área | Herramientas |
+| --- | --- |
+| Automatización | Python, Automation Anywhere, APIs REST, web scraping, SQL |
+| IA aplicada | Agentes de código, MCP, skills, Spec-Driven Development |
+| Backend y diseño | Java, Spring Boot, JPA/Hibernate, TypeScript, Next.js, PostgreSQL |
+| Sistemas | C, concurrencia, sockets, Docker |
+| Juegos, por fuera del trabajo | C#, Unity |
 
-- 🖥️ [**TP Sistemas Operativos (UTN)**](https://github.com/RemersaroRamiro/TP-SSOO-2024)  
-  Desarrollo de un sistema operativo en **C**, compuesto por módulos de **Memoria, CPU, Kernel y FileSystem**.  
-  Se implementó manejo de **concurrencia**, comunicación por **sockets** y administración de procesos.  
-  Proyecto grupal para la materia **Sistemas Operativos** (UTN, 2024).  
+## Contacto
 
----
-
-### 📊 Estadísticas de GitHub  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RemersaroRamiro&layout=compact&theme=tokyonight" alt="langs" height="165"/>
-</p>
-
----
-
-### 🌐 Conectemos  
-
-<p align="center">
-  <a href="mailto:ramiro.remersaro@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
-  <a href="https://www.linkedin.com/in/ramiroremersaro/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;
-  <a href="https://github.com/RemersaroRamiro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
+[LinkedIn](https://www.linkedin.com/in/ramiroremersaro/) · [ramiro.remersaro@gmail.com](mailto:ramiro.remersaro@gmail.com)
