@@ -12,8 +12,6 @@ Soy analista SSR de Innovación Tecnológica en **Loginter** y auxiliar docente 
 | --- | --- |
 | Loginter, desde oct. 2026 | Detecto oportunidades de mejora con las áreas y defino cómo se usa la IA en la empresa. |
 | UTN FRBA, desde mar. 2026 | Acompaño a los equipos de Diseño de Sistemas a tomar decisiones y destrabar bloqueos. |
-| Seminario de IA generativa, UTN FRBA | Fui orador en el Aula Magna, con más de 180 personas en sala y 200 por streaming. |
-
 Antes: consultor en IT4 Consulting (abr. 2025 a oct. 2026), a cargo de proyectos para clientes enterprise de punta a punta.
 
 ## Cómo contribuyo
@@ -21,7 +19,7 @@ Antes: consultor en IT4 Consulting (abr. 2025 a oct. 2026), a cargo de proyectos
 - **Escucho antes de proponer.** Relevo el proceso con quien lo hace todos los días.
 - **Traduzco.** Paso necesidades de negocio a soluciones técnicas y explico las decisiones técnicas en términos de negocio.
 - **Ordeno las decisiones.** Qué se resuelve primero, con qué herramienta y quién responde por cada solución.
-- **Enseño.** Mentoreo equipos en la UTN y comparto lo que aprendo en charlas abiertas.
+- **Enseño.** Ayudo a los estudiantes a llevar la teoría a decisiones concretas en sus proyectos.
 - **Lidero equipos.** Fui gerente general de un emprendimiento de Junior Achievement, elegido por votación de más de 30 personas.
 - **Dejo todo documentado.** Cada solución queda lista para que otra persona la mantenga.
 
