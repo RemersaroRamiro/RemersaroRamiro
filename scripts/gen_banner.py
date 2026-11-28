@@ -32,7 +32,7 @@ EDGES = ["ab", "bc", "cd", "ae", "be", "ce", "cg", "dg", "ef", "fg", "gh", "ei",
 def banner(t: dict) -> str:
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
-        f'aria-label="Ramiro Remersaro. Automatización e IA aplicada a procesos.">',
+        f'aria-label="Ramiro Remersaro. Soluciones tecnológicas para lo que haga falta.">',
         f'<rect width="{W}" height="{H}" rx="16" fill="{t["bg"]}"/>',
     ]
     dots = [f'<circle cx="{x}" cy="{y}" r="1.4"/>'
@@ -55,7 +55,7 @@ def banner(t: dict) -> str:
         f'<text x="62" y="200" font-family="{SANS}" font-size="68" font-weight="700" fill="{t["text"]}" '
         f'letter-spacing="-1.5">Ramiro Remersaro</text>',
         f'<text x="64" y="250" font-family="{SANS}" font-size="28" fill="{t["muted"]}">'
-        f'Automatización e IA aplicada a procesos</text>',
+        f'Soluciones tecnológicas para lo que haga falta</text>',
         f'<text x="64" y="310" font-family="{MONO}" font-size="20">'
         f'<tspan fill="{t["amber"]}">Loginter</tspan><tspan fill="{t["muted"]}">  ·  </tspan>'
         f'<tspan fill="{t["teal"]}">UTN FRBA</tspan></text>',
@@ -68,5 +68,5 @@ if __name__ == "__main__":
     out = Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
     for name, theme in THEMES.items():
-        (out / f"header-{name}.svg").write_text(banner(theme), encoding="utf-8")
-        print("wrote", out / f"header-{name}.svg")
+        (out / f"profile-{name}.svg").write_text(banner(theme), encoding="utf-8")
+        print("wrote", out / f"profile-{name}.svg")

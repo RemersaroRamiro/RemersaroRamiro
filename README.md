@@ -1,26 +1,26 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Ramiro Remersaro. Automatización e IA aplicada a procesos. Loginter y UTN FRBA." src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
+  <img alt="Ramiro Remersaro. Soluciones tecnológicas para lo que haga falta. Loginter y UTN FRBA." src="assets/profile-light.svg" width="100%">
 </picture>
 
-Soy analista SSR de Innovación Tecnológica en **Loginter** y auxiliar docente en la **UTN FRBA**. Me siento con las áreas, entiendo cómo trabajan y decido con ellas qué conviene automatizar y cómo llevarlo a producción.
+Soy analista SSR de Innovación Tecnológica en **Loginter** y auxiliar docente en la **UTN FRBA**. Me siento con las áreas, entiendo qué necesitan y encuentro la herramienta tecnológica que lo resuelve.
 
 ## Ahora
 
 | Dónde | Qué hago |
 | --- | --- |
-| Loginter, desde oct. 2026 | Defino lineamientos de uso de IA y criterios de gobierno para las automatizaciones. |
+| Loginter, desde oct. 2026 | Detecto oportunidades de mejora con las áreas y defino cómo se usa la IA en la empresa. |
 | UTN FRBA, desde mar. 2026 | Acompaño a los equipos de Diseño de Sistemas a tomar decisiones y destrabar bloqueos. |
 | Seminario de IA generativa, UTN FRBA | Fui orador en el Aula Magna, con más de 180 personas en sala y 200 por streaming. |
 
-Antes: consultor de automatización en IT4 Consulting (abr. 2025 a oct. 2026), a cargo de proyectos para clientes enterprise de punta a punta.
+Antes: consultor en IT4 Consulting (abr. 2025 a oct. 2026), a cargo de proyectos para clientes enterprise de punta a punta.
 
 ## Cómo contribuyo
 
 - **Escucho antes de proponer.** Relevo el proceso con quien lo hace todos los días.
 - **Traduzco.** Paso necesidades de negocio a soluciones técnicas y explico las decisiones técnicas en términos de negocio.
-- **Ordeno las decisiones.** Qué se automatiza, cómo se construye y quién responde por cada automatización.
+- **Ordeno las decisiones.** Qué se resuelve primero, con qué herramienta y quién responde por cada solución.
 - **Enseño.** Mentoreo equipos en la UTN y comparto lo que aprendo en charlas abiertas.
 - **Lidero equipos.** Fui gerente general de un emprendimiento de Junior Achievement, elegido por votación de más de 30 personas.
 - **Dejo todo documentado.** Cada solución queda lista para que otra persona la mantenga.
