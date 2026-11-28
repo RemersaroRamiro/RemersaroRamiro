@@ -68,5 +68,5 @@ if __name__ == "__main__":
     out = Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
     for name, theme in THEMES.items():
-        (out / f"banner-{name}.svg").write_text(banner(theme), encoding="utf-8")
-        print("wrote", out / f"banner-{name}.svg")
+        (out / f"header-{name}.svg").write_text(banner(theme), encoding="utf-8")
+        print("wrote", out / f"header-{name}.svg")

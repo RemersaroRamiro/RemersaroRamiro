@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Ramiro Remersaro. Automatización e IA aplicada a procesos. Loginter y UTN FRBA." src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Ramiro Remersaro. Automatización e IA aplicada a procesos. Loginter y UTN FRBA." src="assets/header-light.svg" width="100%">
 </picture>
 
 Soy analista SSR de Innovación Tecnológica en **Loginter** y auxiliar docente en la **UTN FRBA**. Me siento con las áreas, entiendo cómo trabajan y decido con ellas qué conviene automatizar y cómo llevarlo a producción.
